@@ -1,0 +1,6 @@
+a=int(input("Enter the number::"))
+b=int(input("Enter teh number::"))
+print("The sum is::",a+b)
+print("The difference is::",a-b)
+print("The Multiple is::",a*b)
+print("The division is::",a/b)

@@ -1,0 +1,9 @@
+print("Hello")
+x=10
+b=20
+c=x+b
+print(c)
+print("c")
+word="Instagram"
+new=word[2:6]
+print(new)
